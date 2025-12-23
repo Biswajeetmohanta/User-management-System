@@ -1,0 +1,8 @@
+[core]
+	repositoryformatversion = 0
+	filemode = true
+	bare = true
+[remote "origin"]
+	url = 10.56.152.17:/data/repositories/2/nw/2d/fa/0f/599185847/657606442.git
+	fetch = +refs/*:refs/*
+	mirror = true
